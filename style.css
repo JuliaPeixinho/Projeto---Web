@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif; 
+    color: white; 
+}
+
+
+.home-bg { background-image: url("img/SUIÇA1.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.culinaria-bg { background-image: url("img/suiçaaaatrem.jpg"); 
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.cultura-bg { background-image: url("img/switzerland-020.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.economia-bg { background-image: url("img/bern.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.pontos-bg { background-image: url("img/montanhassuiças.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.quiz-bg { background-image: url("img/unnamed.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.login-bg { background-image: url("img/ricardo-gomez-angel-344513.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.cadastro-bg { background-image: url("img/paisagemsuiça.jpg"); 
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+
+header {
+    background-color: #df0b06; 
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed; 
+    top: 0;
+    width: 95%;
+    z-index: 5;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    position: relative;
+    color: white; 
+}
+
+nav a {
+    color: white; 
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover { 
+    text-decoration: underline;
+}
+
+.nav-links {
+    position: absolute;
+    right: 40px;
+}
+
+ul {
+    list-style-position: inside;
+    text-align: center;
+    padding-left: 0;
+}
+
+.caixa {
+    width: 70%;
+    max-width: 1100px;
+    margin: 150px auto; 
+    background: rgba(0,0,0,0.55);
+    padding: 30px 60px;
+    border-radius: 28px;
+    text-align: center;
+    color: white; 
+}
+
+
+h1, h2, h3, p, li, label {
+    color: white; 
+}
+
+.caixa-large { 
+    padding: 50px 60px 80px 60px; 
+}
+
+
+.img-centro {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+
+.quiz-form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.quiz-linha {
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+}
+
+.quiz-coluna {
+    width: 50%;
+    text-align: left;
+    color: white;
+}
+
+.pergunta {
+    margin-bottom: 35px;
+}
+
+.pergunta p {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.pergunta label {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.form-container {
+    width: 55%;
+    max-width: 700px;
+    margin: 120px auto; 
+    background: rgba(0,0,0,0.60);
+    padding: 40px 50px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+.form-container h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.input-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.input-row input {
+    width: 280px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: black;
+    font-size: 15px;
+}
+
+.botao {
+    background: #df0b06;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+}
+
+.botao:hover {
+    background: #ff1c12;
+}
+
+.form-termos {
+    font-size: 12px;
+    margin-top: 15px;
+    line-height: 1.4;
+    color: white;
+}
